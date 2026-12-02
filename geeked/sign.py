@@ -17,7 +17,7 @@ from geeked.icon import IconSolver
 class LotParser:
     def __init__(self):
         # 这一行由 GitHub Actions 自动更新，请保持格式
-        self.mapping = {"n[1:1]+n[7:7]+n[0:0]+n[17:17]":'n[26:29]'}
+        self.mapping = {"n[23:26]+n[2:5]":'n[2:7]'}
         self.lot = []
         self.lot_res = []
         for k, v in self.mapping.items():
@@ -183,7 +183,7 @@ function encrypt_asymmetric_2(input, key) {
         lot_number = data['lot_number']
         pow_detail = data['pow_detail']
         # 这一行由 GitHub Actions 自动更新
-        abo = {"X4Rs":"2UoU"}
+        abo = {"BHGy":"z1RX"}
         base = abo | {
             **Signer.generate_pow(lot_number, captcha_id, pow_detail['hashfunc'], pow_detail['version'],
                                   pow_detail['bits'], pow_detail['datetime'], ""),
